@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "5.1.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.1.2/apk/qingying-5.1.2.apk",
-  "sha256": "e128570baf2a7fe10ae95a9e85f1e318172fc1b97abe5d20963d5bb03fafabeb",
+  "versionCode": 82,
+  "versionName": "5.1.5",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.1.5/apk/qingying-5.1.5.apk",
+  "sha256": "96d50bf53b9bff3dfa59c8a0fe8492f761c96764035bdcba9223df4601c2f674",
   "size": 398234,
-  "note": "· 增加影视备用源，搜索结果更多\n· 更新直播线路，播放更稳定"
+  "note": "· 首页推荐新增简介，片名更醒目\n· 修复清除数据后推荐海报模糊"
 }
