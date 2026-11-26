@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "5.1.5",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.1.5/apk/qingying-5.1.5.apk",
-  "sha256": "96d50bf53b9bff3dfa59c8a0fe8492f761c96764035bdcba9223df4601c2f674",
+  "versionCode": 83,
+  "versionName": "5.1.6",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.1.6/apk/qingying-5.1.6.apk",
+  "sha256": "ba007b5ea828094a1c53c12ce59f560e120a1552ef9b9e20e8c8db390bbbc8d1",
   "size": 398234,
-  "note": "· 首页推荐新增简介，片名更醒目\n· 修复清除数据后推荐海报模糊"
+  "note": "· 更换闪电与量子影视接口，加载更稳\n· 优化分类加载速度"
 }
