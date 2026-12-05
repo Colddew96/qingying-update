@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "5.1.6",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.1.6/apk/qingying-5.1.6.apk",
-  "sha256": "ba007b5ea828094a1c53c12ce59f560e120a1552ef9b9e20e8c8db390bbbc8d1",
-  "size": 398234,
-  "note": "· 更换闪电与量子影视接口，加载更稳\n· 优化分类加载速度"
+  "versionCode": 84,
+  "versionName": "5.2.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.2.0/apk/qingying-5.2.0.apk",
+  "sha256": "8754c40ee24838d895536515bbbb1d6256add7f5a9cc7a69b52c321e13671bcf",
+  "size": 414618,
+  "note": "· 首页推荐大升级：五档片单随心切，艺术字片名更好看，自动帮你找能播的源\n· 找片更准更稳：优先正片，修好了推荐卡焦点和剧名显示的小毛病"
 }
