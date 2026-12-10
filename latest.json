@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "5.2.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.2.0/apk/qingying-5.2.0.apk",
-  "sha256": "8754c40ee24838d895536515bbbb1d6256add7f5a9cc7a69b52c321e13671bcf",
-  "size": 414618,
-  "note": "· 首页推荐大升级：五档片单随心切，艺术字片名更好看，自动帮你找能播的源\n· 找片更准更稳：优先正片，修好了推荐卡焦点和剧名显示的小毛病"
+  "versionCode": 85,
+  "versionName": "5.3.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.0/apk/qingying-5.3.0.apk",
+  "sha256": "2a3ed6fa28f27918c79ff152793ce6f0e567f3639ca708a260b9219eeb13f224",
+  "size": 422810,
+  "note": "· 首页现在能左右滑着换背景了，选中的海报会放大一点，一进来就停在第一张\n· 屏保花字淡入淡出更自然，背景提前缓存、切过去就出图，影视接口也换稳了"
 }
