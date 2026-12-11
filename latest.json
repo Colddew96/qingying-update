@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "5.3.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.0/apk/qingying-5.3.0.apk",
-  "sha256": "2a3ed6fa28f27918c79ff152793ce6f0e567f3639ca708a260b9219eeb13f224",
+  "versionCode": 86,
+  "versionName": "5.3.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.1/apk/qingying-5.3.1.apk",
+  "sha256": "3eabb0a33fa8e69ce6f66102f338695462df3acd3ccb13baf625956f023d5946",
   "size": 422810,
   "note": "· 首页现在能左右滑着换背景了，选中的海报会放大一点，一进来就停在第一张\n· 屏保花字淡入淡出更自然，背景提前缓存、切过去就出图，影视接口也换稳了"
 }
