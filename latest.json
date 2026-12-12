@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "5.3.1",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.1/apk/qingying-5.3.1.apk",
-  "sha256": "3eabb0a33fa8e69ce6f66102f338695462df3acd3ccb13baf625956f023d5946",
-  "size": 422810,
-  "note": "· 首页现在能左右滑着换背景了，选中的海报会放大一点，一进来就停在第一张\n· 屏保花字淡入淡出更自然，背景提前缓存、切过去就出图，影视接口也换稳了"
+  "versionCode": 87,
+  "versionName": "5.3.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.2/apk/qingying-5.3.2.apk",
+  "sha256": "e00d56b4289a2aaffe839588712a8b615f550b66f92e28c894e5b67f047ffab6",
+  "size": 422887,
+  "note": "· 详情页布局更稳了：海报大小固定不再跟着简介变，片名、年份、导演、简介统一放大变白，按钮换成磨砂样式，亮色暗色背景都看得清\n· 历史、搜索、设置这些页面的背景换成毛玻璃虚化，首页的剧情年份和简介也放大变白，整体看着更清爽"
 }
