@@ -1,0 +1,29 @@
+name: 直播清单每日更新
+
+# 每天北京时间 06:30 自动刷新直播线路：拉订阅 → 换线路 → 校验 → 推仓 → 清 CDN。
+# 源头订阅 live.776512.xyz 每天 06:00 更新，这里跟在它后面半小时跑。
+# GitHub Actions 的 cron 用 UTC：北京 06:30 = UTC 前一天 22:30。
+on:
+  schedule:
+    - cron: '30 22 * * *'
+  workflow_dispatch:   # 支持在 Actions 页面手动点一次测试
+
+# 脚本要 push 清单回本仓，需要写权限
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出更新仓
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true   # 让脚本里的 git push 能认证（默认即是）
+
+      - name: Python 版本
+        run: python3 --version
+
+      - name: 拉取订阅并发布清单
+        run: python3 update_live.py
