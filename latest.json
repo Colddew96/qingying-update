@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "5.3.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.2/apk/qingying-5.3.2.apk",
-  "sha256": "e00d56b4289a2aaffe839588712a8b615f550b66f92e28c894e5b67f047ffab6",
+  "versionCode": 88,
+  "versionName": "5.3.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.3/apk/qingying-5.3.3.apk",
+  "sha256": "d84abb111439084cd8bfb6e1a9aab8f9411a814654433e2948e0caa9b09c6c9d",
   "size": 422887,
-  "note": "· 详情页布局更稳了：海报大小固定不再跟着简介变，片名、年份、导演、简介统一放大变白，按钮换成磨砂样式，亮色暗色背景都看得清\n· 历史、搜索、设置这些页面的背景换成毛玻璃虚化，首页的剧情年份和简介也放大变白，整体看着更清爽"
+  "note": "· 直播线路更新更及时：每天自动获取最新清单，手动更新也能拿到最新的，已是最新时会明确提示\n· 设置页显示清单生成时间，本次直播线路已换新，更新失败后会更快重试"
 }
