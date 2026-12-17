@@ -13,7 +13,9 @@
   * 基础表来自本仓最新的 live-*.txt，不是主仓 assets/live.txt（云端没有主仓）。
   * live.json 的 lan 字段是给 48 寸老电视的局域网地址（用户电脑上 --serve 的地址），
     云端 runner 的 IP 对它毫无意义 —— 所以原样保留旧值，绝不覆盖。
-  * 版本号/时间用北京时间（UTC+8），和现有文件命名习惯一致。
+  * 文件名/version 用真实运行时间（UTC+8），避免同一天多次跑撞名；
+    live.json 的 time 写计划时间（最近一个北京 06:30），App 显示稳定；
+    built 另存真实生成时间，方便排查 GitHub Actions 延迟。
   * 订阅拉不到 / 解析为空 / 校验不过 / 内容与上版相同 → 都安全跳过，不动仓库。
 
 本地验证：python3 update_live.py --dry-run [--sub-file 本地订阅.m3u]
@@ -230,6 +232,19 @@ def beijing_now():
     return datetime.now(timezone(timedelta(hours=8)))
 
 
+def planned_beijing():
+    """当前时刻之前最近一个计划发布点：北京 06:30。
+
+    GitHub Actions 的 schedule 会延迟，live.json 的 time 用计划点，
+    不跟着实际运行时刻乱跳；version/文件名仍用真实时间避免撞名。
+    """
+    now = beijing_now()
+    target = now.replace(hour=6, minute=30, second=0, microsecond=0)
+    if now < target:
+        target -= timedelta(days=1)
+    return target
+
+
 def old_lan():
     """保留旧 live.json 里的 lan（48 寸局域网地址），云端绝不覆盖。"""
     try:
@@ -249,6 +264,7 @@ def publish(text, dry):
     new_text, touched, untouched = text
     rows, ts_cnt, m3u_cnt = stats(new_text)
     now = beijing_now()
+    plan = planned_beijing()
     version = int(now.strftime("%Y%m%d%H%M"))
     fname = "live-%d.txt" % version
     while os.path.exists(os.path.join(REPO, fname)):
@@ -257,7 +273,8 @@ def publish(text, dry):
     meta = {
         "version": version,
         "file": fname,
-        "time": now.strftime("%Y-%m-%d %H:%M"),
+        "time": plan.strftime("%Y-%m-%d %H:%M"),
+        "built": now.strftime("%Y-%m-%d %H:%M"),
         "channels": rows,
         "ts": ts_cnt,
         "m3u8": m3u_cnt,
