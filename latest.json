@@ -1,7 +1,7 @@
 {
   "versionCode": 88,
   "versionName": "5.3.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.3/apk/qingying-5.3.3.apk",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.3/apk/qingying-5.3.3.apk",
   "sha256": "d84abb111439084cd8bfb6e1a9aab8f9411a814654433e2948e0caa9b09c6c9d",
   "size": 422887,
   "note": "· 直播线路更新更及时：每天自动获取最新清单，手动更新也能拿到最新的，已是最新时会明确提示\n· 设置页显示清单生成时间，本次直播线路已换新，更新失败后会更快重试"
