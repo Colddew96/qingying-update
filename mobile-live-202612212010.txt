@@ -1,0 +1,18 @@
+# 轻影手机版 · M5 直播测试源（2026-12-21）
+# 格式：分组<TAB>频道名<TAB>线路1<TAB>线路2...
+# 当前为公开测试链接，仅用于验证直播播放与换线；正式版接入源表热更新。
+卫视频道	浙江国际	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+卫视频道	河北卫视	https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
+卫视频道	贵州卫视	https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+卫视频道	西藏卫视（中文）	https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+卫视频道	西藏卫视（藏语）	https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+地方台	吉林白城1套	https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+地方台	延边综合	https://srs.iybtv.cn/video/YBTV11/index.m3u8
+地方台	兰州新闻综合	https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+地方台	兰州文旅	https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+地方台	宜昌三峡综合	https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+地方台	宜昌三峡旅游	https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+地方台	荆门新闻综合	https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+地方台	湖南经济	https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+测试线路	多线路测试（手动换线）	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8	https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8	https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+测试线路	自动换线测试（首线不可用）	http://127.0.0.1:9/live.m3u8	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8	https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
