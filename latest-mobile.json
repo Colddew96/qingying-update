@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.2/apk/qingying-mobile-1.0.2.apk",
-  "sha256": "326768f562fad676374656eaee9e4afe7a68a5f919947e6173cb44e338de9045",
-  "size": 314511,
-  "note": "· 正式版改用 qingying.jks 签名（与轻影 TV 版同一证书）\n· 含直播 Tab、直播线路云端热更新、多线路自动换线\n· 如之前装过调试版 1.0.1，需先卸载一次再安装本版"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.3/apk/qingying-mobile-1.0.3.apk",
+  "sha256": "fd3598a9c86ae8cb6532625c8aef8c4a54dc03c8f0c2291715187227b42f3aa3",
+  "size": 318607,
+  "note": "· 直播频道扩充到 45 台：央视 1-15/17、25 个卫视、凤凰中文/资讯、金鹰卡通\n· 直播源接入 yuanzl77/IPTV 每日自动更新，启动后自动拉取最新线路\n· 直播改走本地中继并接入音频旁路，改善部分机型有画面没声音"
 }
