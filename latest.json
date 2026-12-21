@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "5.3.4",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.4/apk/qingying-5.3.4.apk",
-  "sha256": "5670b958a3aa1610d39e80a725ea3b2d8c67b72b1acaabf4dbde41ac33582810",
+  "versionCode": 90,
+  "versionName": "5.3.5",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.5/apk/qingying-5.3.5.apk",
+  "sha256": "e1069f061838cb735138092b9de2082ed88a585aa0483f74ac0adfa6da81982e",
   "size": 418791,
-  "note": "· 亮度调节改为仅在播放页生效，退出自动还原，不再请求系统设置权限\n· 修复更新下载失败：新增稳定下载通道，连不上时自动切换"
+  "note": "· 修复开启热点时直播无法播放\n· 换台更跟手：去掉切换频道时多余的等待，频道切换响应更快"
 }
