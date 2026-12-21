@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.1/apk/qingying-mobile-1.0.1.apk",
+  "sha256": "6e9f6f801f18afe7d5ca76ea00ef34511f9280323514513796e70afd48a4e646",
+  "size": 314511,
+  "note": "· 接入直播 Tab 与公开测试源，支持多线路自动换线与手势控制\n· 直播线路支持云端清单热更新，设置页新增手动刷新入口\n· 设置页新增版本检查更新与安装包校验"
+}
