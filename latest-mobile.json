@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.24/apk/qingying-mobile-1.0.24.apk",
-  "sha256": "34514bb9c7449fbed602ed81f9b89bfdbaccd350e26224bde8264b607dbb0832",
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.25/apk/qingying-mobile-1.0.25.apk",
+  "sha256": "821ce3880e7ca8f3b401091de9d5b9e389ead32679657140d08d0d7c73803f6c",
   "size": 393278,
-  "note": "· 筛选栏改深灰磨砂胶囊配白字，选中态清晰，筛选面板加底衬不再被海报干扰\n· 全局胶囊圆角统一 18dp，底部导航加深减少海报透出\n· 设置页取消「Hero 剧照」固定项，恢复默认自动轮播\n· 延续滑动防误触与分类无限翻页"
+  "note": "· 去掉筛选面板与底部导航外侧大胶囊，改通栏无圆角暗衬\n· 全局选中胶囊统一为右上角「收起」同款浅雾白玻璃，圆角统一 18dp\n· 详情页片源/选集/返回胶囊同步统一；演员名改纯文字，与导演行一致\n· 延续滑动防误触、分类无限翻页与磨砂默认风格"
 }
