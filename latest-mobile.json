@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.18/apk/qingying-mobile-1.0.18.apk",
-  "sha256": "cbaedc60cbc00091a08a1e3b5de2e587f7a380f7e89f354f1491648a01da6e5f",
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.19/apk/qingying-mobile-1.0.19.apk",
+  "sha256": "2752c55e3392c0e681702d68c8164614fcafc66bc3bda02f8fe0b938367976fc",
   "size": 372551,
-  "note": "· 首页全新改版：通栏剧照 Hero、主色跟随背景、上下渐变承接剧照边缘色\n· 新增搜索（片名/拼音）、收藏、我的页继续观看\n· 分类页横滑切换、整页滑入过渡、缓存先显并记忆滚动位置\n· 设置新增「首页推荐」：可选 Hero 剧照，五档片单支持开关与排序\n· 返回逻辑优化：分类/其他 Tab 返回回推荐，推荐页再按一次退出"
+  "note": "· 首页 Hero 剧照与下方推荐栏去重：排第 1 位的片单只做 Hero 轮播，不在下方重复出现\n· 剧照顶部渐变改为窄边过渡，上半部分剧照不再被遮挡\n· 修复推荐页切到电视剧时过渡生硬，与分类间切换保持同一滑入动画"
 }
