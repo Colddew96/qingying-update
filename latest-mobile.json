@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.23/apk/qingying-mobile-1.0.23.apk",
-  "sha256": "1185716f7ebab42af666738bd3537bcc8f5a4f1808ce2e5fce544db42d52c68f",
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.24/apk/qingying-mobile-1.0.24.apk",
+  "sha256": "34514bb9c7449fbed602ed81f9b89bfdbaccd350e26224bde8264b607dbb0832",
   "size": 393278,
-  "note": "· 全局手势闸口彻底根治上下/斜滑误触进详情，静止后轻点正常\n· 磨砂弹窗内白色文字统一校正为深色，按钮蓝色，不再与背景同色\n· 默认磨砂玻璃风格；各分类自动连续翻页，不几页到底"
+  "note": "· 筛选栏改深灰磨砂胶囊配白字，选中态清晰，筛选面板加底衬不再被海报干扰\n· 全局胶囊圆角统一 18dp，底部导航加深减少海报透出\n· 设置页取消「Hero 剧照」固定项，恢复默认自动轮播\n· 延续滑动防误触与分类无限翻页"
 }
