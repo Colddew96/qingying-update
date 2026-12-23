@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.20/apk/qingying-mobile-1.0.20.apk",
-  "sha256": "c0ca326d9ad704dd42f35d7a86888b3a0115ab0e09829405e4f34776c46bc7d8",
-  "size": 376647,
-  "note": "· 厂牌页换上各厂牌 Logo，片单扩充到 40 部\n· 设置、搜索、详情等页面背景色跟随首页剧照主色\n· 详情页背景改用高清横图并优化放大清晰度\n· 设置与我的页入口改用图标，演员改为名字胶囊"
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.21/apk/qingying-mobile-1.0.21.apk",
+  "sha256": "b6ed404f2d2f45906b8abf28f173cddd43bc5a10f7a87805588b5f27bd6e2a41",
+  "size": 389182,
+  "note": "· 推荐剧照记住浏览位置，切换页面返回不跳位、顶部主色一致\n· 直播整合为连续台号，顶部圆角小窗默认静音播放，按音量键或全屏开声\n· 修复上滑惯性误触进详情、分类页点首页 Tab 回推荐\n· 弹窗与胶囊升级液态玻璃，设置中可切换冰透/磨砂/极光三种风格\n· 厂牌、直播、我的页返回键改为「再按一次退出」"
 }
