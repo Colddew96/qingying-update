@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.19/apk/qingying-mobile-1.0.19.apk",
-  "sha256": "2752c55e3392c0e681702d68c8164614fcafc66bc3bda02f8fe0b938367976fc",
-  "size": 372551,
-  "note": "· 首页 Hero 剧照与下方推荐栏去重：排第 1 位的片单只做 Hero 轮播，不在下方重复出现\n· 剧照顶部渐变改为窄边过渡，上半部分剧照不再被遮挡\n· 修复推荐页切到电视剧时过渡生硬，与分类间切换保持同一滑入动画"
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.20/apk/qingying-mobile-1.0.20.apk",
+  "sha256": "c0ca326d9ad704dd42f35d7a86888b3a0115ab0e09829405e4f34776c46bc7d8",
+  "size": 376647,
+  "note": "· 厂牌页换上各厂牌 Logo，片单扩充到 40 部\n· 设置、搜索、详情等页面背景色跟随首页剧照主色\n· 详情页背景改用高清横图并优化放大清晰度\n· 设置与我的页入口改用图标，演员改为名字胶囊"
 }
