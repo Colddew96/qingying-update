@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.25/apk/qingying-mobile-1.0.25.apk",
-  "sha256": "821ce3880e7ca8f3b401091de9d5b9e389ead32679657140d08d0d7c73803f6c",
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.26/apk/qingying-mobile-1.0.26.apk",
+  "sha256": "e53b29578aad4df0c14fbb0ff96b2e2f3e1141084e8ab40715adb88e390ee61a",
   "size": 393278,
-  "note": "· 去掉筛选面板与底部导航外侧大胶囊，改通栏无圆角暗衬\n· 全局选中胶囊统一为右上角「收起」同款浅雾白玻璃，圆角统一 18dp\n· 详情页片源/选集/返回胶囊同步统一；演员名改纯文字，与导演行一致\n· 延续滑动防误触、分类无限翻页与磨砂默认风格"
+  "note": "· 底部 4 个分类图标与文字统一纯白，选中态仍由浅雾白胶囊标识\n· 底栏底层新增 170dp 柔和模糊渐变过渡层，亮色海报下也能清晰辨认\n· 延续全局浅雾白玻璃胶囊、滑动防误触与分类无限翻页"
 }
