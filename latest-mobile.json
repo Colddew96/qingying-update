@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.28/apk/qingying-mobile-1.0.28.apk",
-  "sha256": "b2abb98d34a740f1fb8afba90a159a84dfd7f518a03968db7698cb6f46928a6e",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.29/apk/qingying-mobile-1.0.29.apk",
+  "sha256": "0d0c3404c7ba5c629122bec2761edc717bc747f5a1b4f6a0b6bbddd138af89c8",
   "size": 397374,
-  "note": "· 推荐片单弹窗的开关改为胶囊样式（蓝灰渐变药丸 + 白色滑块）\n· 弹窗出现时底层页面做模糊处理，弹窗保持浅雾白玻璃，与胶囊选中态同色\n· 「我的」页移除检查更新，版本检查并入「设置 - 关于轻影」弹窗"
+  "note": "· 详情页去掉片源行，改为演员阵容（导演 + 主演）\n· 片源自动优选对齐 TV：进详情后台预检、自动换到可播源/正片/完整源\n· 详情页头图上下渐变融入背景，消除状态栏与内容区的硬分界线\n· 有观看记录时主按钮显示「继续播放 · 第X集 mm:ss」，一键续播"
 }
