@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.22/apk/qingying-mobile-1.0.22.apk",
-  "sha256": "803948b2df2c2e8f0cb6148070937400a7ffad009ce36ccbf2819e65d18d5c8c",
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.23/apk/qingying-mobile-1.0.23.apk",
+  "sha256": "1185716f7ebab42af666738bd3537bcc8f5a4f1808ce2e5fce544db42d52c68f",
   "size": 393278,
-  "note": "· 彻底修复上下/斜向滑动误触进详情页，静止后轻点仍正常\n· 胶囊与弹窗默认改为磨砂玻璃风格，设置中仍可切换冰透/极光\n· 各分类支持自动连续翻页，用上全部 8 个视频源，不再几页到底"
+  "note": "· 全局手势闸口彻底根治上下/斜滑误触进详情，静止后轻点正常\n· 磨砂弹窗内白色文字统一校正为深色，按钮蓝色，不再与背景同色\n· 默认磨砂玻璃风格；各分类自动连续翻页，不几页到底"
 }
