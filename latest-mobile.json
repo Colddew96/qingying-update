@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.30/apk/qingying-mobile-1.0.30.apk",
-  "sha256": "a0e8a918c79abc313ee1562fa0b3f9bb46339cd22d3cc1a40b4babf84a392569",
-  "size": 409662,
-  "note": "· 挖孔屏全屏铺满：画面延伸进挖孔区域，控件自动避让摄像头\n· 点播右上角新增「投屏」胶囊：搜索局域网 DLNA 电视并投屏，支持从当前进度续播\n· 点播新增屏幕锁定/解锁按钮，锁定后禁用误触与返回"
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.31/apk/qingying-mobile-1.0.31.apk",
+  "sha256": "cf86a2ae730b77c261ed30cb088fa4beeaefa5137fdf35617863ef434145003c",
+  "size": 413680,
+  "note": "· 横屏直播单击唤出右侧频道列表（p2 样式），3 秒无操作自动隐藏，面板内可换线\n· 设置页移除二级入口，整体内嵌到「我的」Tab；「我的-内容」去掉重复的观看历史\n· 新增深浅模式（跟随系统 / 浅色 / 深色），全站页面、弹窗与状态栏图标同步适配"
 }
