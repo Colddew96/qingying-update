@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.31/apk/qingying-mobile-1.0.31.apk",
-  "sha256": "cf86a2ae730b77c261ed30cb088fa4beeaefa5137fdf35617863ef434145003c",
-  "size": 413680,
-  "note": "· 横屏直播单击唤出右侧频道列表（p2 样式），3 秒无操作自动隐藏，面板内可换线\n· 设置页移除二级入口，整体内嵌到「我的」Tab；「我的-内容」去掉重复的观看历史\n· 新增深浅模式（跟随系统 / 浅色 / 深色），全站页面、弹窗与状态栏图标同步适配"
+  "versionCode": 33,
+  "versionName": "1.0.32",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.32/apk/qingying-mobile-1.0.32.apk",
+  "sha256": "8a79ddf19012d7f176fe7d12c3e9ac8cf7a4b44fa3678555c4a60f5e33bfe0ab",
+  "size": 417776,
+  "note": "· 厂牌页改版：双列圆角大卡，去掉「查看片单」，点整卡进入专区\n· 新增厂牌卡片风格：品牌色卡片 / 虚化封面（代表作横图模糊压暗 + 半透明磨砂铭牌），可在 设置 → 显示 → 厂牌卡片 切换\n· 「关于轻影」弹窗重新排版：徽标、标题、版本、简介与更新日志层级更清晰"
 }
