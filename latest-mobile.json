@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.3/apk/qingying-mobile-1.0.3.apk",
-  "sha256": "fd3598a9c86ae8cb6532625c8aef8c4a54dc03c8f0c2291715187227b42f3aa3",
-  "size": 318607,
-  "note": "· 直播频道扩充到 45 台：央视 1-15/17、25 个卫视、凤凰中文/资讯、金鹰卡通\n· 直播源接入 yuanzl77/IPTV 每日自动更新，启动后自动拉取最新线路\n· 直播改走本地中继并接入音频旁路，改善部分机型有画面没声音"
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.18/apk/qingying-mobile-1.0.18.apk",
+  "sha256": "cbaedc60cbc00091a08a1e3b5de2e587f7a380f7e89f354f1491648a01da6e5f",
+  "size": 372551,
+  "note": "· 首页全新改版：通栏剧照 Hero、主色跟随背景、上下渐变承接剧照边缘色\n· 新增搜索（片名/拼音）、收藏、我的页继续观看\n· 分类页横滑切换、整页滑入过渡、缓存先显并记忆滚动位置\n· 设置新增「首页推荐」：可选 Hero 剧照，五档片单支持开关与排序\n· 返回逻辑优化：分类/其他 Tab 返回回推荐，推荐页再按一次退出"
 }
