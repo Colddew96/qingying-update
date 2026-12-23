@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.26/apk/qingying-mobile-1.0.26.apk",
-  "sha256": "e53b29578aad4df0c14fbb0ff96b2e2f3e1141084e8ab40715adb88e390ee61a",
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.27/apk/qingying-mobile-1.0.27.apk",
+  "sha256": "1b786f1bb342b0a29a7536bea57974890e06ce76b9af0d0ccad843bcd9f0c68a",
   "size": 393278,
-  "note": "· 底部 4 个分类图标与文字统一纯白，选中态仍由浅雾白胶囊标识\n· 底栏底层新增 170dp 柔和模糊渐变过渡层，亮色海报下也能清晰辨认\n· 延续全局浅雾白玻璃胶囊、滑动防误触与分类无限翻页"
+  "note": "· 移除 Hero 剧照的年份/地区/分类与评分行，下方推荐分类剧名上移完整显示\n· 顶部遮罩改为 96dp 六段缓降渐变，剧照上移时频道栏下方不再有硬分界线\n· 延续纯白底栏、浅雾白玻璃胶囊、滑动防误触与分类无限翻页"
 }
