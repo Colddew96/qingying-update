@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.29/apk/qingying-mobile-1.0.29.apk",
-  "sha256": "0d0c3404c7ba5c629122bec2761edc717bc747f5a1b4f6a0b6bbddd138af89c8",
-  "size": 397374,
-  "note": "· 详情页去掉片源行，改为演员阵容（导演 + 主演）\n· 片源自动优选对齐 TV：进详情后台预检、自动换到可播源/正片/完整源\n· 详情页头图上下渐变融入背景，消除状态栏与内容区的硬分界线\n· 有观看记录时主按钮显示「继续播放 · 第X集 mm:ss」，一键续播"
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.30/apk/qingying-mobile-1.0.30.apk",
+  "sha256": "a0e8a918c79abc313ee1562fa0b3f9bb46339cd22d3cc1a40b4babf84a392569",
+  "size": 409662,
+  "note": "· 挖孔屏全屏铺满：画面延伸进挖孔区域，控件自动避让摄像头\n· 点播右上角新增「投屏」胶囊：搜索局域网 DLNA 电视并投屏，支持从当前进度续播\n· 点播新增屏幕锁定/解锁按钮，锁定后禁用误触与返回"
 }
