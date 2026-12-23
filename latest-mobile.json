@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.0.32/apk/qingying-mobile-1.0.32.apk",
-  "sha256": "8a79ddf19012d7f176fe7d12c3e9ac8cf7a4b44fa3678555c4a60f5e33bfe0ab",
+  "versionCode": 34,
+  "versionName": "1.1.0",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.0/apk/qingying-mobile-1.1.0.apk",
+  "sha256": "711f1b52b2fd3a31ded7cf28d67c328b8e832f9b12f9c89604f813ef77848239",
   "size": 417776,
-  "note": "· 厂牌页改版：双列圆角大卡，去掉「查看片单」，点整卡进入专区\n· 新增厂牌卡片风格：品牌色卡片 / 虚化封面（代表作横图模糊压暗 + 半透明磨砂铭牌），可在 设置 → 显示 → 厂牌卡片 切换\n· 「关于轻影」弹窗重新排版：徽标、标题、版本、简介与更新日志层级更清晰"
+  "note": "· 浅色模式首页推荐剧照上下渐隐收窄，剧照主体更清晰\n· 「关于轻影」弹窗：图标换成 App Logo，简介精简为两段\n· 「我的」播放区去掉「清空观看记录」"
 }
