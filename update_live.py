@@ -34,6 +34,32 @@ from datetime import datetime, timedelta, timezone
 
 REPO = os.path.dirname(os.path.abspath(__file__))
 KEEP_FILES = 3
+MOBILE_PREFIX = "mobile-live-"
+MOBILE_INDEX = "mobile-live.json"
+MOBILE_MAX_LINES = 4
+MOBILE_GROUP_MAP = {
+    "央视频道": "央视", "卫视频道": "卫视", "广东频道": "卫视",
+    "港·澳·台": "港澳台", "港澳台": "港澳台", "影视频道": "影视", "少儿频道": "少儿",
+}
+MOBILE_GROUP_ORDER = ["央视", "卫视", "港澳台", "影视", "少儿"]
+MOBILE_SAT_ORDER = [
+    "湖南卫视", "浙江卫视", "东方卫视", "北京卫视", "江苏卫视", "安徽卫视",
+    "广东卫视", "深圳卫视", "山东卫视", "四川卫视", "湖北卫视", "河南卫视",
+    "河北卫视", "天津卫视", "辽宁卫视", "吉林卫视", "黑龙江卫视", "江西卫视",
+    "贵州卫视", "云南卫视", "重庆卫视", "广西卫视", "海南卫视", "宁夏卫视",
+    "青海卫视", "甘肃卫视", "陕西卫视", "新疆卫视", "西藏卫视", "内蒙古卫视",
+    "三沙卫视", "东南卫视",
+]
+MOBILE_NAME_MAP = {
+    "CCTV1": "CCTV-1 综合", "CCTV2": "CCTV-2 财经", "CCTV3": "CCTV-3 综艺",
+    "CCTV4": "CCTV-4 中文国际", "CCTV5": "CCTV-5 体育", "CCTV5+": "CCTV-5+ 体育赛事",
+    "CCTV6": "CCTV-6 电影", "CCTV7": "CCTV-7 国防军事", "CCTV8": "CCTV-8 电视剧",
+    "CCTV9": "CCTV-9 纪录", "CCTV10": "CCTV-10 科教", "CCTV11": "CCTV-11 戏曲",
+    "CCTV12": "CCTV-12 社会与法", "CCTV13": "CCTV-13 新闻", "CCTV14": "CCTV-14 少儿",
+    "CCTV15": "CCTV-15 音乐", "CCTV16": "CCTV-16 奥林匹克", "CCTV17": "CCTV-17 农业农村",
+    "CETV1": "CETV-1 教育", "CETV2": "CETV-2 教育", "CETV3": "CETV-3 教育",
+    "CETV4": "CETV-4 教育",
+}
 TS_MAX_PER_CHANNEL = 6
 HLS_MAX_PER_CHANNEL = 2
 TS_SOURCES = ["https://live.776512.xyz"]
@@ -228,6 +254,132 @@ def stats(text):
     return rows, ts, m3u
 
 
+def mobile_convert(m3u):
+    """把上游每日 M3U 转成手机版 HLS 清单（和 App 端 LiveM3u / tools/gen_live_from_776.py 同一套规则）。"""
+    if not m3u or "#EXTINF" not in m3u:
+        return ""
+    order = []
+    chans = {}
+    group = name = ""
+    for raw in m3u.replace("\r", "").split("\n"):
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("#EXTINF"):
+            m = re.search(r'group-title="([^"]*)"', line)
+            group = m.group(1) if m else ""
+            name = line.rsplit(",", 1)[-1].strip() if "," in line else ""
+            continue
+        if line.startswith("#"):
+            continue
+        if not group or not name:
+            continue
+        if group.startswith("公告"):
+            group = name = ""
+            continue
+        url = line.split("$", 1)[0].strip()
+        low = url.lower()
+        if not ((low.startswith("http://") or low.startswith("https://")) and ".m3u8" in low):
+            group = name = ""
+            continue
+        g = MOBILE_GROUP_MAP.get(group, group)
+        n = MOBILE_NAME_MAP.get(name, name)
+        key = (g, n)
+        if key not in chans:
+            chans[key] = []
+            order.append(key)
+        us = chans[key]
+        if url not in us and len(us) < MOBILE_MAX_LINES:
+            us.append(url)
+        group = name = ""
+    if not order:
+        return ""
+    groups = []
+    for g, _ in order:
+        if g not in groups:
+            groups.append(g)
+    first_group = {}
+    for i, (g, _) in enumerate(order):
+        if g not in first_group:
+            first_group[g] = i
+    groups.sort(key=lambda x: (MOBILE_GROUP_ORDER.index(x) if x in MOBILE_GROUP_ORDER else 99,
+                               first_group[x]))
+    out = [
+        "# 轻影手机版 · 内置直播频道（源：live.776512.xyz/yuanzl77，上游每日自动更新）",
+        "# 由 tools/gen_live_from_776.py 同款规则生成；只收手机可直接播放的 HLS 线路，每台最多 %d 条。" % MOBILE_MAX_LINES,
+        "# 格式：分组<TAB>频道名<TAB>线路1<TAB>线路2...（App 启动后自动从上游刷新更新）",
+    ]
+    base = list(order)
+    prev = None
+    for g in groups:
+        if prev is not None:
+            out.append("")
+        prev = g
+        names = [n for gg, n in order if gg == g]
+        if g == "卫视":
+            names.sort(key=lambda n: (MOBILE_SAT_ORDER.index(n) if n in MOBILE_SAT_ORDER
+                                      else len(MOBILE_SAT_ORDER), base.index((g, n))))
+        for n in names:
+            out.append("\t".join([g, n] + chans[(g, n)]))
+    return "\n".join(out) + "\n"
+
+
+def mobile_stats(text):
+    rows = lines = 0
+    for raw in text.replace("\r", "").split("\n"):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        col = line.split("\t")
+        if len(col) < 3:
+            continue
+        rows += 1
+        lines += sum(1 for u in col[2:] if u.strip())
+    return rows, lines
+
+
+def validate_mobile(text):
+    """和设备端 LiveListUpdater.validate 同一套门槛（手机档：台数 ≥ 5、URL 合法）。"""
+    if not text or len(text) < 300:
+        return "内容太少（%d 字符）" % len(text or "")
+    rows = bad = 0
+    for raw in text.replace("\r", "").split("\n"):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        col = line.split("\t")
+        if len(col) < 3 or not col[1].strip():
+            bad += 1
+            continue
+        urls = 0
+        for u in col[2:]:
+            u = u.strip()
+            if not u:
+                continue
+            urls += 1
+            low = u.lower()
+            if not (low.startswith("http://") or low.startswith("https://")):
+                bad += 1
+        if urls == 0:
+            bad += 1
+            continue
+        rows += 1
+    if rows < 5:
+        return "台数太少（%d）" % rows
+    if bad > 1:
+        return "有 %d 行地址不合法" % bad
+    return None
+
+
+def latest_mobile_base():
+    files = sorted(f for f in os.listdir(REPO)
+                   if f.startswith(MOBILE_PREFIX) and f.endswith(".txt"))
+    if not files:
+        return ""
+    with io.open(os.path.join(REPO, files[-1]), encoding="utf-8") as f:
+        return f.read()
+
+
 def beijing_now():
     return datetime.now(timezone(timedelta(hours=8)))
 
@@ -336,6 +488,68 @@ def publish(text, dry):
     return True
 
 
+def publish_mobile(text, dry):
+    rows, lines = mobile_stats(text)
+    now = beijing_now()
+    plan = planned_beijing()
+    version = int(now.strftime("%Y%m%d%H%M"))
+    fname = MOBILE_PREFIX + "%d.txt" % version
+    while os.path.exists(os.path.join(REPO, fname)):
+        version += 1
+        fname = MOBILE_PREFIX + "%d.txt" % version
+    meta = {
+        "version": version,
+        "file": fname,
+        "time": plan.strftime("%Y-%m-%d %H:%M"),
+        "channels": rows,
+        "lines": lines,
+    }
+    log("待发布手机版：%d 台 / %d 条线路 → %s" % (rows, lines, fname))
+    if dry:
+        log("--dry-run，没有写手机版文件、没有推送")
+        return True
+    with io.open(os.path.join(REPO, fname), "w", encoding="utf-8", newline="") as f:
+        f.write(text)
+    with io.open(os.path.join(REPO, MOBILE_INDEX), "w", encoding="utf-8") as f:
+        f.write(json.dumps(meta, ensure_ascii=False, indent=2))
+    olds = sorted(f for f in os.listdir(REPO)
+                  if f.startswith(MOBILE_PREFIX) and f.endswith(".txt"))
+    removed = []
+    for f in olds[:-KEEP_FILES]:
+        try:
+            os.remove(os.path.join(REPO, f))
+            removed.append(f)
+        except OSError:
+            pass
+    if removed:
+        log("清理旧手机版清单：%s" % "、".join(removed))
+    r = git("add", "-A", "--", MOBILE_PREFIX + "*.txt", MOBILE_INDEX)
+    if r.returncode != 0:
+        log("暂存手机版失败：%s" % ((r.stdout or "") + (r.stderr or ""))[:200])
+        return False
+    r = git("-c", "user.name=Colddew", "-c",
+            "user.email=colddew96@users.noreply.github.com",
+            "commit", "-m", "手机版直播清单 %s（%d 台，云端自动）" % (meta["time"], rows))
+    out = (r.stdout or "") + (r.stderr or "")
+    if r.returncode != 0 and "nothing to commit" not in out:
+        log("提交手机版失败：%s" % out[:200])
+        return False
+    r = git("push", "origin", "HEAD:main")
+    if r.returncode != 0:
+        log("推送手机版失败：%s" % ((r.stdout or "") + (r.stderr or ""))[:200])
+        return False
+    log("手机版推送成功")
+    try:
+        req = urllib.request.Request(
+            "https://purge.jsdelivr.net/gh/Colddew96/qingying-update@main/" + MOBILE_INDEX,
+            headers={"User-Agent": UA})
+        OPENER.open(req, timeout=25).read()
+        log("已清手机版 jsDelivr 索引缓存")
+    except Exception as e:
+        log("清手机版缓存失败（不影响）：%s" % type(e).__name__)
+    return True
+
+
 def main():
     args = sys.argv[1:]
     dry = "--dry-run" in args
@@ -346,21 +560,35 @@ def main():
             sub_file = args[i + 1]
 
     ts_map = hls_map = None
+    sub_body = ""
     if sub_file:
         log("从本地文件读订阅：%s" % sub_file)
         with io.open(sub_file, encoding="utf-8", errors="ignore") as f:
-            ts_map, hls_map = parse_subscribe(f.read())
+            sub_body = f.read()
+            ts_map, hls_map = parse_subscribe(sub_body)
     else:
         for src in TS_SOURCES:
             code, body = fetch(src)
             log("订阅 %s → HTTP %s，%d 字节" % (src, code, len(body)))
             if code == 200 and body:
+                sub_body = body
                 ts_map, hls_map = parse_subscribe(body)
                 break
     if not ts_map and not hls_map:
         log("订阅没解析出线路，保留现有清单，本次跳过")
         return 0
     log("解析出 %d 频道 ts / %d 频道 hls" % (len(ts_map), len(hls_map)))
+
+    # 手机版清单：同一份上游 M3U 转成只含 HLS 的 mobile-live-*.txt / mobile-live.json
+    mobile_text = mobile_convert(sub_body)
+    mobile_bad = validate_mobile(mobile_text) if mobile_text else "没有可用的 HLS 频道"
+    mobile_changed = False
+    if mobile_bad:
+        log("手机版清单不合格，本次跳过手机版：%s" % mobile_bad)
+    elif mobile_text.strip() == latest_mobile_base().strip():
+        log("手机版线路和上一版完全相同，无需发布")
+    else:
+        mobile_changed = True
 
     base, base_name = latest_base()
     if not base:
@@ -378,11 +606,21 @@ def main():
         log("校验不通过，不发布：%s" % bad)
         return 1
 
-    if new_text.strip() == base.strip():
-        log("线路和上一版完全相同，无需发布，本次跳过")
+    tv_changed = new_text.strip() != base.strip()
+    if not tv_changed:
+        log("电视版线路和上一版完全相同，无需发布")
+    if not tv_changed and not mobile_changed:
         return 0
-
-    return 0 if publish((new_text, touched, untouched), dry) else 1
+    ok = True
+    if tv_changed:
+        if not publish((new_text, touched, untouched), dry):
+            ok = False
+    if mobile_changed and not dry:
+        if not publish_mobile(mobile_text, dry):
+            ok = False
+    elif mobile_changed and dry:
+        publish_mobile(mobile_text, True)
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

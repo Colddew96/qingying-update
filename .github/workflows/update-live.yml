@@ -1,6 +1,7 @@
 name: 直播清单每日更新
 
 # 每天北京时间 06:30 自动刷新直播线路：拉订阅 → 换线路 → 校验 → 推仓 → 清 CDN。
+# 同一份订阅同时生成手机版（mobile-live.json + mobile-live-*.txt）。
 # 源头订阅 live.776512.xyz 每天 06:00 更新，这里跟在它后面半小时跑。
 # GitHub Actions 的 cron 用 UTC：北京 06:30 = UTC 前一天 22:30。
 on:
@@ -25,5 +26,5 @@ jobs:
       - name: Python 版本
         run: python3 --version
 
-      - name: 拉取订阅并发布清单
+      - name: 拉取订阅并发布电视 / 手机两档清单
         run: python3 update_live.py
