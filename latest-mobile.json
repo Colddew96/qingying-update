@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "1.1.0",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.0/apk/qingying-mobile-1.1.0.apk",
-  "sha256": "711f1b52b2fd3a31ded7cf28d67c328b8e832f9b12f9c89604f813ef77848239",
+  "versionCode": 35,
+  "versionName": "1.1.1",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.1/apk/qingying-mobile-1.1.1.apk",
+  "sha256": "423b67f46707d81b8f2c733f9afdf21ec2f611826f279fc92cf5ce9ea7de5577",
   "size": 417776,
-  "note": "· 浅色模式首页推荐剧照上下渐隐收窄，剧照主体更清晰\n· 「关于轻影」弹窗：图标换成 App Logo，简介精简为两段\n· 「我的」播放区去掉「清空观看记录」"
+  "note": "· 修复浅色模式下首页与详情页花字消失：恢复显示，偏白的透明花字在浅色下自动染成深色，彩色艺术字原样保留\n· 深色模式花字保持白色不变"
 }
