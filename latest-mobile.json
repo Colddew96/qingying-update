@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "1.1.1",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.1/apk/qingying-mobile-1.1.1.apk",
-  "sha256": "423b67f46707d81b8f2c733f9afdf21ec2f611826f279fc92cf5ce9ea7de5577",
-  "size": 417776,
-  "note": "· 修复浅色模式下首页与详情页花字消失：恢复显示，偏白的透明花字在浅色下自动染成深色，彩色艺术字原样保留\n· 深色模式花字保持白色不变"
+  "versionCode": 36,
+  "versionName": "1.1.2",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.2/apk/qingying-mobile-1.1.2.apk",
+  "sha256": "ae3b49d8a26e7b0ea8184a5bbde04219c17660083926d7a6b79ffdf4c126fb83",
+  "size": 425968,
+  "note": "· 浅色模式主色跟随剧照：整页改为保留剧照色相的浅彩底，换剧照柔和渐变\n· 详情页信息行直接显示「年份 · 国家 · 分类」，不再闪切\n· 直播全屏：单击唤出左侧频道列表，右半屏长按唤出直播菜单\n· 直播 Tab：去掉「云端」胶囊，仅播放中的频道显示「播放中」"
 }
