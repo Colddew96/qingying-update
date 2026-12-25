@@ -1,0 +1,37 @@
+# 轻影手机版 · 内置直播频道（源：live.776512.xyz/yuanzl77，上游每日自动更新）
+# 由 tools/gen_live_from_776.py 同款规则生成；只收手机可直接播放的 HLS 线路，每台最多 4 条。
+# 格式：分组<TAB>频道名<TAB>线路1<TAB>线路2...（App 启动后自动从上游刷新更新）
+央视	CCTV-1 综合	http://110.72.58.126:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0	http://116.11.4.13:8181/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-5 体育	http://116.11.4.13:8181/tsfile/live/faacts/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-5+ 体育赛事	http://113.206.103.227:8089/newlive/live/hls/6/live.m3u8	http://118.122.144.115:8888/newlive/live/hls/6/live.m3u8	http://113.205.161.214:8089/newlive/live/hls/6/live.m3u8
+央视	CCTV-6 电影	http://113.206.103.227:8089/newlive/live/hls/7/live.m3u8	http://113.205.161.214:8089/newlive/live/hls/7/live.m3u8
+央视	CCTV-7 国防军事	http://123.123.204.71:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.194.32:9998/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-8 电视剧	http://123.123.204.71:9998/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0	http://61.162.52.6:8088/newlive/live/hls/9/live.m3u8
+央视	CCTV-9 纪录	http://123.123.194.32:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0	http://59.174.118.69:7777/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0	http://59.175.10.132:7777/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-10 科教	http://123.123.194.32:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-11 戏曲	http://123.123.205.109:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.194.32:9998/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-12 社会与法	http://123.123.205.109:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.194.32:9998/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0	http://118.122.144.115:8888/newlive/live/hls/13/live.m3u8
+央视	CCTV-13 新闻	http://123.123.205.109:9998/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-14 少儿	http://123.123.194.32:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-15 音乐	http://183.239.248.218:8181/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0	http://219.140.5.106:7777/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+央视	CCTV-17 农业农村	http://59.173.123.158:7777/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+
+卫视	浙江卫视	http://110.72.58.126:8181/tsfile/live/0124_2.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	东方卫视	http://123.123.194.32:9998/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0	http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
+卫视	北京卫视	http://110.72.58.126:8181/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	江苏卫视	http://123.123.204.71:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.194.32:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	安徽卫视	http://123.123.194.32:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	广东卫视	http://123.123.194.32:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0	http://110.72.58.126:8181/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	深圳卫视	http://123.123.194.32:9998/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0	http://110.72.58.126:8181/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	山东卫视	http://110.72.58.126:8181/tsfile/live/0131_2.m3u8?key=txiptv&playlive=1&authid=0
+卫视	四川卫视	http://110.72.58.126:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	湖北卫视	http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0	http://110.72.58.126:8181/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	河南卫视	http://219.140.7.249:7777/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	河北卫视	http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8	http://120.40.39.246:352/newlive/live/hls/33/live.m3u8
+卫视	天津卫视	http://110.72.58.126:8181/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	江西卫视	http://183.239.248.218:8181/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	贵州卫视	http://123.123.205.109:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0	http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
+卫视	重庆卫视	http://121.19.134.70:808/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	宁夏卫视	http://219.145.59.166:8888/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	东南卫视	http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8	http://120.40.39.246:352/newlive/live/hls/20/live.m3u8	http://61.162.52.6:8088/newlive/live/hls/20/live.m3u8
+卫视	厦门卫视	http://120.40.39.246:352/newlive/live/hls/28/live.m3u8	http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
