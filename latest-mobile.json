@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.1.3",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.3/apk/qingying-mobile-1.1.3.apk",
-  "sha256": "96771f9fbc7a41b4a6a9c0834c20e83777ec4702b8fb01fcd3c7bb0a7b047df7",
-  "size": 434253,
-  "note": "· 浅色「我的」图标换蓝紫渐变并居中，底栏实色收口、渐变收窄\n· 直播起播与音画同步优化：按频道记忆线路、判活放宽、音频去重\n· 详情页简介固定来源不跳变，超出三行点击弹窗查看全文\n· 深色卡片与弹窗改为低透明半透明白叠加，模糊增强、白字更清晰"
+  "versionCode": 38,
+  "versionName": "1.1.4",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.4/apk/qingying-mobile-1.1.4.apk",
+  "sha256": "8cfa4c3326868c5de4cedc921007d200183c34217ded713e97d24815e9a0af12",
+  "size": 438349,
+  "note": "· 全网搜索改为全源并发并按相关度排序，剔除无关模糊结果\n· 直播分片边下边转发，起播提速、音画更稳\n· 纪录片筛选新增「出品方」行，按出品方别名全源搜索、剧集优先\n· 分类页顶部 2 秒内双下滑两次唤出筛选栏，缓出展开更跟手"
 }
