@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "5.3.5",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.5/apk/qingying-5.3.5.apk",
-  "sha256": "e1069f061838cb735138092b9de2082ed88a585aa0483f74ac0adfa6da81982e",
-  "size": 418791,
-  "note": "· 修复开启热点时直播无法播放\n· 换台更跟手：去掉切换频道时多余的等待，频道切换响应更快"
+  "versionCode": 91,
+  "versionName": "5.3.6",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@v5.3.6/apk/qingying-5.3.6.apk",
+  "sha256": "e508dad55beea0a9cd78a59dba5ee3502b6a2a146a347ff17926cd350d73e5d9",
+  "size": 570611,
+  "note": "· 新增浅色模式与跟随系统，设置页可切换外观\n· 新增轻量启动过渡，冷启动更平滑"
 }
