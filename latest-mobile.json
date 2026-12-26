@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.1.4",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.4/apk/qingying-mobile-1.1.4.apk",
-  "sha256": "8cfa4c3326868c5de4cedc921007d200183c34217ded713e97d24815e9a0af12",
-  "size": 438349,
-  "note": "· 全网搜索改为全源并发并按相关度排序，剔除无关模糊结果\n· 直播分片边下边转发，起播提速、音画更稳\n· 纪录片筛选新增「出品方」行，按出品方别名全源搜索、剧集优先\n· 分类页顶部 2 秒内双下滑两次唤出筛选栏，缓出展开更跟手"
+  "versionCode": 39,
+  "versionName": "1.1.5",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.5/apk/qingying-mobile-1.1.5.apk",
+  "sha256": "f7fb3584447607e133752e380ecd24076a41104c00d6f2698e1fadf653f1b250",
+  "size": 458982,
+  "note": "· 「我的 → 首页推荐」新增推荐更新频率设置（24 / 48 / 72 小时）\n· 新增约 1.2 秒轻量启动过渡，浅色蓝紫渐变 / 深色白 Logo，可点跳过\n· 「关于轻影」更新日志只显示最近 6 条，一屏看完\n· 品牌图标重绘为高清全密度档，关于弹窗图标跟随深浅"
 }
