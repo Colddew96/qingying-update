@@ -1,0 +1,32 @@
+# 轻影手机版 · 内置直播频道（源：live.776512.xyz/yuanzl77，上游每日自动更新）
+# 由 tools/gen_live_from_776.py 同款规则生成；只收手机可直接播放的 HLS 线路，每台最多 4 条。
+# 格式：分组<TAB>频道名<TAB>线路1<TAB>线路2...（App 启动后自动从上游刷新更新）
+央视	CCTV-8 电视剧	http://218.13.139.26:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0	http://61.138.99.166:1080/hls/8/index.m3u8
+央视	CCTV-15 音乐	http://120.40.39.246:352/newlive/live/hls/16/live.m3u8
+央视	CCTV-17 农业农村	http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0	http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
+
+卫视	浙江卫视	http://110.72.58.126:8181/tsfile/live/0124_2.m3u8?key=txiptv&playlive=1&authid=0	http://120.40.39.246:352/newlive/live/hls/32/live.m3u8	http://61.138.99.166:1080/hls/63/index.m3u8
+卫视	山东卫视	http://221.221.137.78:8000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0	http://110.72.58.126:8181/tsfile/live/0131_2.m3u8?key=txiptv&playlive=1&authid=0	http://221.221.137.78:9000/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0	http://118.122.144.115:8888/newlive/live/hls/35/live.m3u8
+卫视	四川卫视	http://110.72.58.126:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0	http://112.27.5.218:9901/tsfile/live/faacts/0123_1.m3u8?key=txiptv&playlive=1&authid=0	http://183.239.248.218:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0	http://219.140.7.100:7777/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	湖北卫视	http://123.123.194.32:9998/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	河南卫视	http://221.221.137.78:9000/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0	http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0	http://221.221.137.78:8000/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	河北卫视	http://61.138.99.166:1080/hls/78/index.m3u8	http://112.27.5.218:9901/tsfile/live/faacts/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	天津卫视	http://110.72.58.126:8181/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	辽宁卫视	http://110.72.58.126:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	吉林卫视	http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	黑龙江卫视	http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8	http://61.138.99.166:1080/hls/70/index.m3u8
+卫视	江西卫视	http://221.221.137.78:9000/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0	http://221.221.137.78:8000/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	贵州卫视	http://123.123.194.32:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.205.109:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0	http://123.123.204.71:9998/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	重庆卫视	http://112.27.5.218:9901/tsfile/live/faacts/1034_1.m3u8?key=txiptv&playlive=1&authid=0	http://61.138.99.166:1080/hls/87/index.m3u8
+卫视	广西卫视	http://112.27.5.218:9901/tsfile/live/faacts/0113_2.m3u8?key=txiptv&playlive=1&authid=0
+卫视	宁夏卫视	http://219.145.59.166:8888/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	青海卫视	http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	甘肃卫视	http://61.138.99.166:1080/hls/95/index.m3u8
+卫视	西藏卫视	http://121.19.134.70:808/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+卫视	东南卫视	http://120.40.39.246:352/newlive/live/hls/20/live.m3u8	http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
+卫视	厦门卫视	http://61.162.52.6:8088/newlive/live/hls/28/live.m3u8	http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
+
+港澳台	凤凰资讯	http://183.239.248.218:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+港澳台	凤凰香港	http://183.239.248.218:8181/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+
+少儿	金鹰卡通	http://112.27.5.218:9901/tsfile/live/faacts/1011_1.m3u8?key=txiptv&playlive=1&authid=0
