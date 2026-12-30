@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.1.7",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.1.7/apk/qingying-mobile-1.1.7.apk",
-  "sha256": "9108c73f8d0824faed2cd0d0bdcb06f1e8704b832a9e215cccf6ced7a2e3bd43",
-  "size": 458902,
-  "note": "· 推荐页剧照空闲预热：后台低优先级线程在空闲时提前把后面几张 Hero 剧照下到磁盘，不抢首屏海报加载线程\n· 推荐轮播更稳：下一张剧照未缓存好时不执行 6 秒自动切换，就绪后无缝切图，手动滑动不受影响\n· 图片缓存写入改为原子替换，避免预热落盘与显示读盘撞车"
+  "versionCode": 42,
+  "versionName": "1.2.0",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/Colddew96/qingying-update@mobile-v1.2.0/apk/qingying-mobile-1.2.0.apk",
+  "sha256": "c90116ab4520232b711d1dec0da3d284dd0be7d7283aaa3708d68309c230f9f9",
+  "size": 471190,
+  "note": "· 沉浸大图首页：Hero 剧照占比提升至约 70% 屏高，顶部加权裁剪保住人物头部与花字，重力视差让剧照与花字分层错动\n· 首页样式可一键回退：我的 → 显示 → 首页样式（沉浸大图 / 经典紧凑，默认沉浸）\n· 顶栏去黑遮罩：改用剧照顶部虚化柔焦渐变，文字颜色随剧照明暗自适应，浅色分类行按背景自适应\n· 选中分类放大加粗，搜索/筛选胶囊与频道栏等高同字号；修复滑动时顶栏跳动与整屏刷新\n· 剧照上下过渡改为连续虚化溶解，消除横纹与硬缝；详情页浅色顶栏减淡，减少奶白洗白\n· 分类页右下浮动搜索 🔍：上移至约 59% 屏高，浅雾白玻璃胶囊，上滑渐隐、下滑常显\n· 卡片剧名单行展示，超长剧名自动滚动；收紧「我的」页顶部留白"
 }
